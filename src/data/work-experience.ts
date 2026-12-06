@@ -38,7 +38,7 @@ export const workExperience: WorkExperience[] = [
       "Architected custom medical LLM using Hugging Face and LangChain for clinical reasoning",
       "Built scalable backend infrastructure with FastAPI, MongoDB, and Docker",
       "Developed internal fine-tuning pipelines for domain-specific healthcare models",
-      "Secured 5 Lakh INR seed funding from ISB's iVenture program for AI innovation"
+      "Selected for ISB's i-venture accelerator programme"
     ],
     images: [
       {
